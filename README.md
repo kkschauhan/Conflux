@@ -1,20 +1,21 @@
-# **Conflux** 
-*Small-worlds create local confluences whose behaviors spread.*
+# Conflux
 
-> An interactive lab for **public-goods dynamics**.  
-> Simulate networks, tune **tax / reward / punishment**, add **noise**, and watch cooperation emerge (or collapse) in real time.  
-> Built with **Next.js 14 (App Router)** + **TypeScript** + **Tailwind**.
+How do taxes, rewards and penalties change cooperation? Conflux lets you run a public goods game on different networks and compare what happens over time.
+
+[Open the simulator](https://conflux-eight.vercel.app) · [Explore the model](lib/sim.ts) · [Run locally](#-quick-start)
 
 <p align="center">
   <a href="https://nextjs.org/"><img alt="Next.js" src="https://img.shields.io/badge/Next.js-14-black?logo=nextdotjs"></a>
   <a href="https://www.typescriptlang.org/"><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5-blue?logo=typescript"></a>
   <a href="https://tailwindcss.com/"><img alt="Tailwind" src="https://img.shields.io/badge/Tailwind-3-38BDF8?logo=tailwindcss&logoColor=white"></a>
-  <a href="https://tinyurl.com/conflux-live"><img alt="Conflux Live" src="https://img.shields.io/badge/Live-Conflux-10B981?logo=vercel&logoColor=white"></a>
+  <a href="https://conflux-eight.vercel.app"><img alt="Conflux Live" src="https://img.shields.io/badge/Live-Conflux-10B981?logo=vercel&logoColor=white"></a>
 </p>
 
 ---
 
-## 🔗 [Click here to check it out live!](https://tinyurl.com/conflux-live)
+## Try an experiment
+
+Choose a network and run the simulation with rewards off. Turn rewards on with a positive reward rate, keep the other settings unchanged and run it again. Compare the average contribution over time. Repeat on a different network to see whether the effect holds.
 
 - **Home** — interactive simulator (sliders/toggles)
 - **Experiments** — factorial sweeps with **line charts**, **heatmap**, and **CSV export**
@@ -52,7 +53,7 @@
 
 ---
 
-## 🖼 Snapshots
+## 🖼 Screenshots
 
 
 | Home (Simulator) | Factorial (Curve) |
@@ -65,7 +66,9 @@
 
 ```bash
 # 1) Install
-npm i
+git clone https://github.com/kkschauhan/Conflux.git
+cd Conflux
+npm ci
 
 # 2) Dev server
 npm run dev
@@ -228,7 +231,7 @@ MIT — do anything, just keep the license and attribution.
 ---
 
 ## 📬 Contact
-- **Live:** https://tinyurl.com/conflux  
+- **Live:** https://conflux-eight.vercel.app  
 - **LinkedIn:** [@LinkedIn/KKSChauhan](https://www.linkedin.com/in/kkschauhan)  
 - **GitHub:** [@GitHub/KKSChauhan](https://github.com/kkschauhan)  
 - **Email:** kshitij7chauhan@gmail.com
